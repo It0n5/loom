@@ -1,6 +1,6 @@
 # loom
 
-**0Loom** is a visual planner for LLM harnesses: the prompts, models, tools, retrieval, evaluation, guardrails and people around a model. You lay the pieces out as nodes on a canvas, connect them with typed wires, and attach an owner, a status, an estimate and a confidence to each. The plan, the dates and the cost fall out of the diagram. One HTML file, no dependencies.
+**Loom** is a visual planner for LLM harnesses: the prompts, models, tools, retrieval, evaluation, guardrails and people around a model. You lay the pieces out as nodes on a canvas, connect them with typed wires, and attach an owner, a status, an estimate and a confidence to each. The plan, the dates and the cost fall out of the diagram. One HTML file, no dependencies.
 
 ![A harness plan on the canvas, with the node inspector open](docs/screenshot.png)
 
